@@ -1,16 +1,16 @@
 ---
 colors:
-  primary: "#2563EB"        # Enterprise blue (trust, reliability)
-  secondary: "#06B6D4"      # Tech accent (innovation)
+  primary: "#EFEAE7"        # Enterprise blue (trust, reliability)
+  secondary: "#000000"      # Tech accent (innovation)
   accent: "#10B981"         # Success / metrics
-  background: "#0A0F1C"     # Deep enterprise dark
+  background: "#FFFFFF"     # Deep enterprise dark
   surface: "#111827"
   text_primary: "#F9FAFB"
-  text_secondary: "#9CA3AF"
-  border: "#1F2937"
+  text_secondary: "#000000"
+  border: "#E5E0D8"
 
 typography:
-  fontFamily: "Inter, sans-serif"
+  fontFamily: "Roboto"
   headingWeight: 700
   bodyWeight: 400
   scale:
@@ -38,27 +38,13 @@ shadows:
   glow: "0 0 40px rgba(37,99,235,0.25)"
 ---
 
-# Iron / STG Landing Page Design System
-
 ## Core Principle
-
-This is an **enterprise infrastructure product**.
 
 Design must communicate:
 - scale
 - reliability
 - cost efficiency
 - global reach
-
----
-
-## Messaging Strategy
-
-1. Enterprise problem → infrastructure cost & complexity  
-2. Solution → optimized global IT operations  
-3. Outcome → savings + scalability  
-
----
 
 ## Hero Section
 
